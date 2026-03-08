@@ -10,7 +10,7 @@ router.get('/courses', async(req,res)=> {
 
         if(error) 
             return res.status(500).json({error : error.message});
-        res.join(data);
+        res.json(data);
 });
 
 
